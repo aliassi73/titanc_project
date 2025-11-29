@@ -1,0 +1,117 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.pycoverage
+.cache/
+pytest_cache/
+
+# Mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Pyright
+.pyright/
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Notebook auto-save
+*.autosave
+
+# -------------------------
+# Machine Learning files
+# -------------------------
+*.h5
+*.hdf5
+*.model
+*.pth
+*.pt
+*.joblib
+*.pkl
+*.pickle
+
+# Temporary datasets
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+
+# Large output folders
+outputs/
+logs/
+runs/
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+.history/
+*.code-workspace
+
+# -------------------------
+# OS files (Windows / Mac)
+# -------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -------------------------
+# Env files
+# -------------------------
+*.env
+.env/
+.env.local
+*.ini
+
+# -------------------------
+# Other
+# -------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+*.lock
